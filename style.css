@@ -1,0 +1,25 @@
+/* Untuk latar belakang seluruh halaman */
+body {
+    background-image: url('Screenshot_2025-10-22_204535-removebg-preview.png');
+    
+    /* Properti tambahan agar tampilannya bagus (SANGAT DISARANKAN): */
+
+    /* Mencegah gambar berulang */
+    background-repeat: no-repeat;
+    
+    /* Menjaga gambar agar menutupi seluruh area tanpa distorsi */
+    background-size: cover; 
+    
+    /* Memastikan gambar tetap di tempatnya saat halaman digulir */
+    background-attachment: fixed; 
+    
+    /* Memposisikan gambar agar berada di tengah */
+    background-position: center center;
+}
+
+/* Contoh untuk elemen div tertentu */
+.header-hero {
+    background-image: url('../images/hero-beach.png');
+    background-size: cover;
+    height: 400px; /* Harus diberi tinggi agar gambar terlihat */
+}
